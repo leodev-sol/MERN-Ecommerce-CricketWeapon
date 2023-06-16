@@ -157,7 +157,7 @@ function ResetPassword() {
               align="center"
               style={{ marginTop: ".5rem" }}
             >
-              <Link href="#" className={classes.createAccount}>
+              <Link to="/login" className={classes.createAccount}>
                 Cancel
               </Link>
             </Typography>
