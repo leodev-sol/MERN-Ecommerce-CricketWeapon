@@ -8,24 +8,23 @@ import {
   FormControl,
   Select,
   MenuItem,
-
 } from "@mui/material";
 import { useAlert } from "react-alert";
-import {useHistory} from "react-router-dom";  
+import { useHistory } from "react-router-dom";
 import { makeStyles } from "@mui/styles";
 
 const useStyles = makeStyles((theme) => ({
-  root: {
+  root_contactus: {
     padding: "8rem 0",
     backgroundColor: "white",
     width: "100%",
     overflow: "hidden",
   },
-  contact_Container: {
+  contact_Container_contactus: {
     width: "70%",
     margin: "0 auto",
   },
-  title: {
+  title_contact_us: {
     color: "#414141",
     fontSize: "1rem !important",
     padding: "1rem 3rem",
@@ -36,19 +35,18 @@ const useStyles = makeStyles((theme) => ({
       fontSize: "14px ",
       padding: "1rem 0",
     },
-
   },
-  divider: {
+  divider_contact: {
     width: "90%",
     backgroundColor: "#b6b6b6",
     margin: "2rem 0 !important",
   },
-  helpTitle: {
+  helpTitle_contact_us: {
     fontSize: "18px",
     color: "black",
     padding: "2rem 0",
   },
-  para: {
+  para_contact: {
     paddingBottom: "3rem",
     marginLeft: "0.5rem",
     color: "#414141",
@@ -57,7 +55,7 @@ const useStyles = makeStyles((theme) => ({
     width: "90%",
     letterSpacing: "2px",
   },
-  address: {
+  address_contacts: {
     paddingBottom: "3rem",
     marginLeft: "0.5rem",
     color: "#414141",
@@ -88,7 +86,6 @@ const useStyles = makeStyles((theme) => ({
       backgroundColor: "#ed1c24 !important",
       color: "white !important",
     },
-
   },
   callButton: {
     backgroundColor: "#292929 !important",
@@ -103,14 +100,14 @@ const useStyles = makeStyles((theme) => ({
     },
     [theme.breakpoints.down("sm")]: {
       padding: "0.8rem 3.2rem   !important",
+    },
   },
-  },
-  formContainer: {
+  formContainer_container: {
     marginTop: "1rem",
     display: "flex",
     flexDirection: "column",
   },
-  formField: {
+  formField_contact: {
     // marginBottom: "2rem",
     width: "100%",
   },
@@ -126,10 +123,10 @@ const useStyles = makeStyles((theme) => ({
       color: "white !important",
     },
   },
-  SelectOption: {
+  SelectOption_contact: {
     width: "100%",
     marginBottom: "2rem",
-    "& .MuiOutlinedInput-root": {
+    "& .MuiOutlinedInput-root_contactus": {
       "& fieldset": {
         borderColor: "#000",
         borderRadius: "none !important",
@@ -141,31 +138,30 @@ const useStyles = makeStyles((theme) => ({
         },
       },
     },
-    "& .MuiSelect-root": {
+    "& .MuiSelect-root_contactus": {
       backgroundColor: "white",
       color: "black",
     },
     "& .MuiSelect-icon": {
       color: "black",
     },
-    "& .MuiList-root": {
+    "& .MuiList-root_contactus": {
       backgroundColor: "white",
       color: "black",
     },
   },
-  lableText: {
+  lableText_contact: {
     color: "#000",
     fontSize: "1rem",
     fontWeight: "500",
     marginBottom: "1rem",
   },
-  menu : {
-    "& .MuiList-root": {
+  menu_contact: {
+    "& .MuiList-root_contactus": {
       backgroundColor: "white",
       color: "black",
     },
-  }
-  
+  },
 }));
 
 const ContactForm = () => {
@@ -183,19 +179,19 @@ const ContactForm = () => {
   };
 
   return (
-    <Box className={classes.root}>
-      <div className={classes.contact_Container}>
-        <Typography variant="h2" className={classes.title}>
+    <Box className={classes.root_contactus}>
+      <div className={classes.contact_Container_contactus}>
+        <Typography variant="h2" className={classes.title_contact_us}>
           Contact Us
         </Typography>
 
-        <Divider className={classes.divider} />
+        <Divider className={classes.divider_contact} />
 
-        <Typography variant="h4" className={classes.helpTitle}>
+        <Typography variant="h4" className={classes.helpTitle_contact_us}>
           Need Help?
         </Typography>
 
-        <Typography variant="body2" className={classes.para}>
+        <Typography variant="body2" className={classes.para_contact}>
           We have live chat available, look for the chat icon in the lower right
           hand corner of this page. If it isn’t there, then give us a call at{" "}
           <strong
@@ -210,7 +206,7 @@ const ContactForm = () => {
           .
         </Typography>
 
-        <Typography variant="body2" className={classes.para}>
+        <Typography variant="body2" className={classes.para_contact}>
           <span className={classes.para2}>7:00-6:00 MST Monday-Friday</span>
           <br />
           <span className={classes.para2}>9:00-4:00 MST Saturday</span>
@@ -218,12 +214,12 @@ const ContactForm = () => {
           <span className={classes.para2}>Closed Sunday</span>
         </Typography>
 
-        <Typography variant="body2" className={classes.para}>
+        <Typography variant="body2" className={classes.para_contact}>
           Catch us outside these hours? Fill out our support form below, and
           we'll be in touch shortly.
         </Typography>
 
-        <Typography variant="body2" className={classes.address}>
+        <Typography variant="body2" className={classes.address_contacts}>
           <span style={{ fontWeight: "500", paddingBottom: "0.5rem" }}>
             CricketWeapon Store, Pvt Ltd.
           </span>
@@ -255,30 +251,32 @@ const ContactForm = () => {
         <div className={classes.supportForm}>
           <Typography
             variant="h4"
-            className={classes.title}
+            className={classes.title_contact_us}
             style={{ paddingBottom: "1rem" }}
-
           >
             Support Form
           </Typography>
 
-          <Typography variant="body2" className={classes.para}>
+          <Typography variant="body2" className={classes.para_contact}>
             Need a quicker answer? Look for our chat icon on the right hand side
             of this page.
           </Typography>
 
-          <form className={classes.formContainer} onSubmit={handleSubmit}>
-            <div className={classes.SelectOption}>
-              <Typography variant="body2" className={classes.lableText}>
+          <form
+            className={classes.formContainer_container}
+            onSubmit={handleSubmit}
+          >
+            <div className={classes.SelectOption_contact}>
+              <Typography variant="body2" className={classes.lableText_contact}>
                 ISSUE *
               </Typography>
-              <FormControl className={classes.formField}>
+              <FormControl className={classes.formField_contact}>
                 <Select
                   labelId="issue-label"
                   id="issue-select"
                   defaultValue="e-commerce"
                   MenuProps={{
-                    classes: { paper: classes.menu },
+                    classes: { paper: classes.menu_contact },
                   }}
                 >
                   <MenuItem value="e-commerce">E-Commerce</MenuItem>
@@ -287,8 +285,8 @@ const ContactForm = () => {
               </FormControl>
             </div>
 
-            <div className={classes.SelectOption}>
-              <Typography variant="body2" className={classes.lableText}>
+            <div className={classes.SelectOption_contact}>
+              <Typography variant="body2" className={classes.lableText_contact}>
                 DETAIL *
               </Typography>
               <FormControl className={classes.formField}>
@@ -297,7 +295,7 @@ const ContactForm = () => {
                   id="detail-select"
                   defaultValue="others"
                   MenuProps={{
-                    classes: { paper: classes.menu },
+                    classes: { paper: classes.menu_contact },
                   }}
                 >
                   <MenuItem value="availability">Availability</MenuItem>
@@ -312,17 +310,17 @@ const ContactForm = () => {
               </FormControl>
             </div>
 
-            <div className={classes.SelectOption}>
-              <Typography variant="body2" className={classes.lableText}>
+            <div className={classes.SelectOption_contact}>
+              <Typography variant="body2" className={classes.lableText_contact}>
                 Language *
               </Typography>
-              <FormControl className={classes.formField}>
+              <FormControl className={classes.formField_contact}>
                 <Select
                   labelId="language-label"
                   id="language-select"
                   defaultValue="english"
                   MenuProps={{
-                    classes: { paper: classes.menu },
+                    classes: { paper: classes.menu_contact },
                   }}
                 >
                   <MenuItem value="english">English</MenuItem>
@@ -334,12 +332,12 @@ const ContactForm = () => {
               </FormControl>
             </div>
 
-            <div className={classes.SelectOption}>
-              <Typography variant="body2" className={classes.lableText}>
+            <div className={classes.SelectOption_contact}>
+              <Typography variant="body2" className={classes.lableText_contact}>
                 {" "}
                 EMAIL *
               </Typography>
-              <FormControl className={classes.formField}>
+              <FormControl className={classes.formField_contact}>
                 <TextField
                   placeholder="Enter Your Email *"
                   id="email-input"
@@ -348,12 +346,12 @@ const ContactForm = () => {
               </FormControl>
             </div>
 
-            <div className={classes.SelectOption}>
-              <Typography variant="body2" className={classes.lableText}>
+            <div className={classes.SelectOption_contact}>
+              <Typography variant="body2" className={classes.lableText_contact}>
                 {" "}
                 MESSAGE *
               </Typography>
-              <FormControl className={classes.formField}>
+              <FormControl className={classes.formField_contact}>
                 <TextField
                   id="message-textarea"
                   multiline

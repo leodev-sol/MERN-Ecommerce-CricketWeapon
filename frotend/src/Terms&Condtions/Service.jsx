@@ -1,21 +1,20 @@
 import React from "react";
 import { makeStyles } from "@material-ui/core/styles";
-
 import {
-  FaShippingFast,
-  FaShieldAlt,
-  FaTags,
-  FaCreditCard,
-} from "react-icons/fa";
+  LocalShipping,
+  Security,
+  LocalOffer,
+  CreditCard,
+} from "@mui/icons-material";
 
 const useStyles = makeStyles((theme) => ({
-  section: {
+  Services_section: {
     backgroundColor: "#000",
     paddingTop: theme.spacing(0.5),
     paddingBottom: theme.spacing(0.5),
     fontFamily: "'Roboto', sans-serif",
   },
-  wrapper: {
+  Services_wrapper: {
     display: "flex",
     gap: "2.5rem",
     width: "100%",
@@ -24,8 +23,7 @@ const useStyles = makeStyles((theme) => ({
     paddingTop: "20px",
     justifyContent: "center",
   },
-  card: {
-    width: "auto",
+  Services_card: {
     display: "flex",
     alignItems: "center",
     backgroundColor: "#111",
@@ -34,17 +32,21 @@ const useStyles = makeStyles((theme) => ({
     marginLeft: "1rem",
     marginBottom: theme.spacing(2),
   },
-  icon: {
+  Services_icon: {
     color: "#ed1c24",
-    fontSize: "2.5rem",
+    fontSize: "3rem",
     marginRight: theme.spacing(2.5),
+    "& svg": {
+      fontSize: "3rem !important",
+    },
+
   },
-  cardTitle: {
+  Services_cardTitle: {
     color: "#fff",
     fontWeight: "bold",
     fontSize: "1rem",
   },
-  cardInfo: {
+  Services_cardInfo: {
     color: "rgba(255, 255, 255, 0.7)",
     fontWeight: 300,
     fontSize: "0.8rem",
@@ -54,25 +56,25 @@ const useStyles = makeStyles((theme) => ({
 const servicesData = [
   {
     id: 1,
-    icon: <FaShippingFast />,
+    icon: <LocalShipping fontSize="large" />,
     title: "Express Delivery",
     info: "Ships in 24 Hours",
   },
   {
     id: 2,
-    icon: <FaShieldAlt />,
+    icon: <Security fontSize="large" />,
     title: "Brand Warranty",
     info: "100% Original products",
   },
   {
     id: 3,
-    icon: <FaTags />,
+    icon: <LocalOffer fontSize="large" />,
     title: "Exciting Deals",
     info: "On all prepaid orders",
   },
   {
     id: 4,
-    icon: <FaCreditCard />,
+    icon: <CreditCard fontSize="large" />,
     title: "Secure Payments",
     info: "SSL / Secure сertificate",
   },
@@ -83,23 +85,22 @@ const Services = () => {
 
   return (
     <>
-      <section id="services" className={classes.section}>
-        <div className={classes.wrapper}>
+      <div  className={classes.Services_section}>
+        <div className={classes.Services_wrapper} style={{ width: "100%" }}>
           {servicesData.map((item) => {
             const { id, icon, title, info } = item;
             return (
-              <div className={classes.card} key={id}>
-                <div className={classes.icon}>{icon}</div>
+              <div className={classes.Services_card} key={id}>
+                <div className={classes.Services_icon}>{icon}</div>
                 <div>
-                  <div className={classes.cardTitle}>{title}</div>
-                  <div className={classes.cardInfo}>{info}</div>
+                  <div className={classes.Services_cardTitle}>{title}</div>
+                  <div className={classes.Services_cardInfo}>{info}</div>
                 </div>
               </div>
             );
           })}
         </div>
-      </section>
-    
+      </div>
     </>
   );
 };
